@@ -1,0 +1,14 @@
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environment
+env/
+
+# Database files
+*.db
+*.sql
+
+# IDE/Editor files
+.vscode/
+.idea/
